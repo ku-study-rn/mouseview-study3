@@ -190,7 +190,7 @@ const welcome = {
   type: jsPsychHtmlButtonResponse,
   stimulus: `<div class="inst"><h2>画像を見る課題</h2>
     <p>この課題は、パソコン（マウスまたはトラックパッド）で行ってください。スマートフォンやタブレットでは行えません。</p>
-    <p>所要時間は約15分です。途中で画面を閉じないでください。</p></div>`,
+    <p>所要時間は15〜20分です。途中で画面を閉じないでください。</p></div>`,
   choices: ["次へ"],
   data: { phase: "welcome" },
 };
