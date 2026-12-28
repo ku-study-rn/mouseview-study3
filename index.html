@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <title>画像を見る課題</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- jsPsych 本体とプラグイン（バージョンを固定しておく） -->
+  <script src="https://unpkg.com/jspsych@8.5.0/dist/index.browser.min.js"></script>
+  <script src="https://unpkg.com/@jspsych/plugin-html-keyboard-response@2.2.0"></script>
+  <script src="https://unpkg.com/@jspsych/plugin-html-button-response@2.1.0"></script>
+  <script src="https://unpkg.com/@jspsych/plugin-preload@2.1.0"></script>
+  <script src="https://unpkg.com/@jspsych/plugin-fullscreen@2.1.0"></script>
+  <script src="https://unpkg.com/@jspsych/plugin-browser-check@2.1.0"></script>
+  <script src="https://unpkg.com/@jspsych/plugin-call-function@2.1.0"></script>
+  <script src="https://unpkg.com/@jspsych/plugin-survey-html-form@2.1.0"></script>
+  <script src="https://unpkg.com/@jspsych/plugin-survey-likert@2.2.0"></script>
+  <!-- DataPipe（データの保存先へ送る） -->
+  <script src="https://unpkg.com/@jspsych/extension-pipe@0.2.0"></script>
+  <!-- MouseView.js 本体と jsPsych 用プラグイン（v0.4.0 をフォルダ内に保存して固定） -->
+  <script src="js/lib/MouseView.js"></script>
+  <script src="js/lib/plugin-mouseview-start.js"></script>
+  <script src="js/lib/plugin-mouseview-stop.js"></script>
+
+  <link rel="stylesheet" href="https://unpkg.com/jspsych@8.5.0/css/jspsych.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 読む順番が大事：設定 → 自作プラグイン → 実験本体 -->
+  <script src="js/config.js"></script>
+  <script src="js/plugins.js"></script>
+  <script src="js/experiment.js"></script>
+</body>
+</html>

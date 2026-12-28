@@ -1,0 +1,46 @@
+/* 実験画面の見た目 */
+:root { --img-w: min(34vw, 480px); --bg: #a8a8a8; }
+body, .jspsych-display-element { background: var(--bg); color: #222; font-family: "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif; }
+.jspsych-display-element { font-size: 18px; line-height: 1.8; }
+
+/* 説明画面 */
+.inst { max-width: 760px; margin: 0 auto; text-align: left; }
+.inst h2 { font-size: 22px; }
+.next { margin-top: 28px; color: #666; font-size: 15px; text-align: center; }
+.key { display: inline-block; min-width: 1.6em; padding: 0 6px; border: 1px solid #888; border-radius: 4px;
+       text-align: center; font-weight: bold; background: #f6f6f6; }
+
+/* 注視点（中央の＋） */
+.fix-wrap { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }
+.fix { width: 60px; height: 60px; border: 2px dashed #bbb; border-radius: 50%; font-size: 36px; line-height: 56px;
+       text-align: center; color: #333; user-select: none; }
+.fix.on { border-color: #1D9E75; background: #eef7f3; }
+.fix-msg { position: fixed; left: 0; right: 0; top: calc(50% + 60px); text-align: center; color: #666; font-size: 15px; }
+
+/* 2枚の画像（画面の左右に対称に置く） */
+.pair { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; gap: var(--gap, 14vw); }
+.pair img { width: var(--img-w); height: auto; user-select: none; -webkit-user-drag: none; }
+
+/* 質問 */
+.question { text-align: center; }
+.question .probe { width: min(24vw, 320px); height: auto; margin: 12px 0; }
+.question .ok { color: #1D9E75; font-weight: bold; }
+.question .ng { color: #D85A30; font-weight: bold; }
+
+.side-btn { width: 140px; margin: 8px 28px; padding: 14px 0; font-size: 22px; }
+
+/* 質問紙 */
+.form { text-align: left; max-width: 640px; margin: 0 auto; }
+.form label { display: block; margin-left: 1em; }
+.form input[type=number] { width: 6em; font-size: 16px; }
+
+/* ToES の選択肢：指定した位置（<br>）以外では改行しない */
+.jspsych-survey-likert-opt-label { white-space: nowrap; }
+
+/* 終了画面 */
+.done { text-align: center; }
+.done .code { font-size: 32px; font-weight: bold; letter-spacing: 3px; margin: 16px 0; }
+.done .codes { display: flex; justify-content: center; gap: 60px; margin: 20px 0; }
+.done .code { background: #fff; padding: 6px 20px; user-select: all; }
+.done .code.id { background: #ffee58; }
+.warn { color: #D85A30; font-size: 15px; }
