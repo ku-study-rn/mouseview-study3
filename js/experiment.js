@@ -33,8 +33,8 @@ const completionHTML = (extra) =>
   `<div class="done"><p>これで終了です。ご協力ありがとうございました。</p>
    <p>Yahoo!クラウドソーシングの画面に、次の2つを入力してください。</p>
    <div class="codes">
-     <div><p>4桁の数字</p><p class="code">${CONFIG.CHECK_NUMBER}</p></div>
      <div><p>コード（英数字10桁）</p><p class="code id">${SUBJECT_ID}</p></div>
+     <div><p>4桁の数字</p><p class="code">${CONFIG.CHECK_NUMBER}</p></div>
    </div>${extra || ""}</div>`;
 
 // ---------- jsPsych の準備（DataPipe 拡張でデータを保存） ----------
