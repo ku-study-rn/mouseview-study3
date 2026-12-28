@@ -3,7 +3,7 @@
 // =====================================================================
 const CONFIG = {
   // DataPipe のダッシュボードに表示される 12文字の Experiment ID を貼り付ける
-  DATAPIPE_ID: "PASTE_YOUR_ID",
+  DATAPIPE_ID: "qkWg07WoShkW",
 
   // 試行の時間（ミリ秒）。MouseView.js の検証研究（Anwyl-Irvine et al., 2022）と同じ 10秒・1秒
   STIM_MS: 10000,
